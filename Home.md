@@ -17,7 +17,15 @@ Step3 is very very important!!!
 
 
 ## Why we need to add two libraries for this project?
-For the file called "Adafruit-GFX-Library-master", it is the graphics core library. In our project, we have to use the OLED to display the EKG diagram of our heart. So, we have to add this to our library to make sure it can plot that out on the OLED.
-For the file called "Adafruit_SSD1306-master", this is the OLED library. We need to use OLED to display the heart rate and the EKG diagram.
+For the file called "Adafruit-GFX-Library-master", it is the graphics core library. In our project, we have to use the OLED to display the EKG diagram of our heart. So, we have to add this to our library to make sure it can plot that out on the OLED.<br>
+For the file called "Adafruit_SSD1306-master", this is the OLED library. We need to use OLED to display the heart rate and the EKG diagram.<br>
 You can get more information in here: https://www.arduinolibraries.info/
+
+## Import funtion in Pulse_sensor.ino
+The "millis()" returns the number of milliseconds that your Arduino board has been powered up. In other words, when you upload your sketech to your Arduino, as soon as the ipload is complete, the clock starts. Millis returns the number of milliseconds that have passed since this upload was completed. 
+
+## Debugging
+As I mentioned before, the pulse sensor is light-based technology. After you upload your program to the Arduino and you didn't put your finger on the pulse sensor, you will see the OLED will display the heart beat and the diagram. The way to solve that is to cover the sensor with a black obstruction to prevent outside light from entering.
+
+
 
