@@ -9,13 +9,15 @@ Modern heart rate monitoring commonly use one of two different methods to record
 
 ## Specific set up steps:
 1. Install the latest version of Arduino. ( https://www.arduino.cc/ )
-2. Download the files on
+2. Download the files called "Adafruit-GFX-Library-master" and "Adafruit_SSD1306-master". 
+3. Copy and paste those two files to the library of the Arduino. There is a screenshot of how I made those two files to the library of Arduino on README.
+4. Download the "pulse_sensor.ino", compile and upload to your project by Arduino.
 
-
-
-
+Step3 is very very important!!!
 
 
 ## Why we need to add two libraries for this project?
-
+For the file called "Adafruit-GFX-Library-master", it is the graphics core library. In our project, we have to use the OLED to display the EKG diagram of our heart. So, we have to add this to our library to make sure it can plot that out on the OLED.
+For the file called "Adafruit_SSD1306-master", this is the OLED library. We need to use OLED to display the heart rate and the EKG diagram.
+You can get more information in here: https://www.arduinolibraries.info/
 
