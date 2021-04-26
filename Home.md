@@ -22,10 +22,13 @@ For the file called "Adafruit_SSD1306-master", this is the OLED library. We need
 You can get more information in here: https://www.arduinolibraries.info/
 
 ## Import funtion in Pulse_sensor.ino
-The "millis()" returns the number of milliseconds that your Arduino board has been powered up. In other words, when you upload your sketech to your Arduino, as soon as the ipload is complete, the clock starts. Millis returns the number of milliseconds that have passed since this upload was completed. 
+The "millis()" returns the number of milliseconds that your Arduino board has been powered up. In other words, when you upload your sketech to your Arduino, as soon as the ipload is complete, the clock starts. Millis returns the number of milliseconds that have passed since this upload was completed.  <br>
+
+The "analogRead()" reads the value from the specificed analog pin. In our project, it is "int value=analogRead(0)", because our pin is A0. The return value is the analog voltage value of the pin.
 
 ## Debugging
-As I mentioned before, the pulse sensor is light-based technology. After you upload your program to the Arduino and you didn't put your finger on the pulse sensor, you will see the OLED will display the heart beat and the diagram. The way to solve that is to cover the sensor with a black obstruction to prevent outside light from entering.
+As I mentioned before, the pulse sensor is light-based technology. After you upload your program to the Arduino and you didn't put your finger on the pulse sensor, you will see the OLED will display the heart beat and the diagram. The way to solve that is to cover the sensor with a black obstruction to prevent outside light from entering. <br>
+I adding a lot of notes during my code, hope it can help you understand the code!
 
-
+ 
 
